@@ -1,0 +1,12 @@
+{
+  "name": "airport-management-system-mern",
+  "version": "1.0.0",
+  "description": "MERN + Python scikit-learn Airport Management System",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "start:client": "npm --prefix client run dev"
+  }
+}
